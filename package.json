@@ -1,0 +1,25 @@
+{
+  "name": "micro-save",
+  "version": "1.0.0",
+  "description": "Micro-savings platform built on the Stellar blockchain",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "stellar"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "keywords": [
+    "stellar",
+    "micro-savings",
+    "blockchain",
+    "monorepo"
+  ],
+  "author": "",
+  "license": "ISC"
+}
